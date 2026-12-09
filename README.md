@@ -220,7 +220,7 @@ SCMS/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/Hassanamil2019/student-counseling-management-system-scms-app.git
+https://github.com/jaimulhaque/-Student-Counseling-Management-System-SCMS-
 cd student-counseling-management-system-scms-app
 ```
 
